@@ -484,6 +484,8 @@
   "Faq": {
     "title": "Preguntas frecuentes",
     "description": "Respuestas sobre flujos, comisiones, cancelaciones, reembolsos y billeteras.",
+    "expandAll": "Expandir todo",
+    "collapseAll": "Contraer todo",
     "items": [
       {
         "question": "¿Qué es un flujo?",

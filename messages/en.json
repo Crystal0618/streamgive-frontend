@@ -484,6 +484,8 @@
   "Faq": {
     "title": "Frequently asked questions",
     "description": "Answers about streams, fees, cancelling, refunds and wallets.",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
     "items": [
       {
         "question": "What is a stream?",
