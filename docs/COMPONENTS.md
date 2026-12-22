@@ -7,6 +7,7 @@ and isn't repeated here — this covers the reusable pieces those pages render.
 ```
 src/components/
 ├── common/
+│   ├── AppShell.tsx             - Wraps every route in the persistent chrome (banners, progress bar) and the wallet and toast providers; skips the chrome on /embed/*. Used by src/app/layout.tsx.
 │   ├── BackendStatusNotice.tsx  - App-wide notice shown when the backend readiness probe fails. Polls every 60s, pauses while the tab is hidden. Rendered by AppShell.
 │   ├── ConnectWalletPrompt.tsx  — "Please connect your wallet" card shown in place of a protected page/form's content.
 │   ├── CopyAddressButton.tsx    — Copies a full address to the clipboard, showing a brief label change as confirmation.
@@ -15,7 +16,8 @@ src/components/
 │   ├── OfflineBanner.tsx        - Alert banner shown when the browser goes offline, so failed requests aren't mistaken for an outage. Rendered by AppShell.
 │   ├── OfflineView.tsx          - Full-page "you're offline" view with a retry button. Used by the /offline page.
 │   ├── RouteProgressBar.tsx     — Top-of-page progress indicator shown during route transitions.
-│   └── ServiceWorkerRegister.tsx - Renders nothing; registers /sw.js on mount and ignores failures. Mounted in src/app/layout.tsx.
+│   ├── ServiceWorkerRegister.tsx - Renders nothing; registers /sw.js on mount and ignores failures. Mounted in src/app/layout.tsx.
+│   └── ShareButton.tsx          - Opens the native share sheet when available, otherwise copies the page link. Used on the NGO profile page.
 ├── dashboard/
 │   └── StreamControls.tsx       — Donor controls for an active stream: top up, modify the rate, or cancel it.
 ├── donate/
@@ -26,6 +28,7 @@ src/components/
 ├── layout/
 │   ├── Footer.tsx               — Site-wide footer with links to GitHub and the docs repo.
 │   ├── Header.tsx                — Site-wide nav bar: logo, page links, wallet connect button, mobile menu.
+│   ├── LocaleSwitcher.tsx        - Language dropdown that writes the NEXT_LOCALE cookie and refreshes the page. Used in Header.
 │   ├── Logo.tsx                  — The StreamGive mark as an inline SVG.
 │   └── ThemeToggle.tsx           — Button that overrides the system color scheme and toggles light/dark mode.
 ├── ngoAdmin/
