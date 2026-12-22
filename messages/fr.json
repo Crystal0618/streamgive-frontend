@@ -366,6 +366,15 @@
     "ngoAdmin": "Administration de l'ONG",
     "platformAdmin": "Administration de la plateforme"
   },
+  "Privacy": {
+    "title": "Politique de confidentialité",
+    "notPublished": "StreamGive n'a pas encore publié de politique de confidentialité.",
+    "dataBeforeCode": "En attendant, voici ce que nous conservons réellement : le frontend ne garde aucune session côté serveur. Les adresses de portefeuille, les candidatures des ONG et les enregistrements de transactions sont gérés par",
+    "dataAfterCode": ", et l'activité de dons et de retraits est elle-même publique sur le réseau Stellar, indépendamment de ce site.",
+    "questions": "Des questions sur le traitement des données ?",
+    "issueLink": "Ouvrir un ticket sur GitHub",
+    "newTabCue": "(s'ouvre dans un nouvel onglet)"
+  },
   "Accessibility": {
     "title": "Déclaration d'accessibilité",
     "intro": "StreamGive vise à respecter les Règles pour l'accessibilité des contenus Web (WCAG) 2.1 niveau AA. Le site prend en charge la navigation au clavier, les lecteurs d'écran, la réduction des animations et les thèmes clair, sombre et à contraste élevé.",
