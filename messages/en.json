@@ -196,7 +196,8 @@
     "withdrawn": "Withdrawn",
     "created": "Created",
     "lastUpdated": "Last updated",
-    "onChainId": "On-chain ID"
+    "onChainId": "On-chain ID",
+    "streamId": "Stream ID"
   },
   "Explorer": {
     "heading": "Explore NGOs",

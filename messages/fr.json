@@ -190,7 +190,8 @@
     "withdrawn": "Retiré",
     "created": "Créé le",
     "lastUpdated": "Dernière mise à jour",
-    "onChainId": "Identifiant on-chain"
+    "onChainId": "Identifiant on-chain",
+    "streamId": "Identifiant du flux"
   },
   "Explorer": {
     "heading": "Découvrir les ONG",

@@ -196,7 +196,8 @@
     "withdrawn": "Retirado",
     "created": "Creado",
     "lastUpdated": "Última actualización",
-    "onChainId": "ID en cadena"
+    "onChainId": "ID en cadena",
+    "streamId": "ID del flujo"
   },
   "Explorer": {
     "heading": "Explorar ONG",
