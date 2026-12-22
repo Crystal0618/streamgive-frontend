@@ -377,6 +377,18 @@
     "ngoAdmin": "Administración de la ONG",
     "platformAdmin": "Administración de la plataforma"
   },
+  "Accessibility": {
+    "title": "Declaración de accesibilidad",
+    "intro": "StreamGive busca cumplir las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1 nivel AA. El sitio admite navegación con teclado, lectores de pantalla, movimiento reducido y temas claro, oscuro y de alto contraste.",
+    "limitationsHeading": "Limitaciones conocidas",
+    "limitationWallet": "Las extensiones de billetera y sus ventanas de firma están fuera de nuestro control y pueden no ser totalmente accesibles.",
+    "limitationTranslations": "Algunas páginas traducidas pueden ir por detrás de la versión en inglés.",
+    "limitationLive": "Las cifras que se actualizan en vivo, como la página de impacto, se refrescan automáticamente.",
+    "reportHeading": "Informar de una barrera",
+    "reportBody": "Si encuentras una barrera de accesibilidad, cuéntanos en qué página estabas y qué tecnología de apoyo usas.",
+    "reportLink": "Abrir una incidencia en GitHub",
+    "newTabCue": "(se abre en una pestaña nueva)"
+  },
   "Metadata": {
     "title": "StreamGive — Donaciones transparentes para ONG",
     "description": "Apoya a organizaciones confiables y genera un impacto significativo mediante donaciones transparentes.",
