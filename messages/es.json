@@ -227,7 +227,8 @@
     "compareBack": "Volver al explorador",
     "verification": "Verificación",
     "notVerified": "No verificada",
-    "backToTop": "Volver arriba"
+    "backToTop": "Volver arriba",
+    "resultCount": "{count, plural, =0 {No se encontraron ONG} one {# ONG encontrada} other {# ONG encontradas}}"
   },
   "Apply": {
     "heading": "Postular como ONG",
@@ -535,6 +536,20 @@
     "ariaLabel": "Copiar dirección {address}",
     "announceCopied": "Dirección copiada al portapapeles.",
     "announceFailed": "No se pudo copiar la dirección. Cópiala manualmente."
+  },
+  "RouteError": {
+    "eyebrow": "Algo salió mal",
+    "heading": "Hemos encontrado un problema inesperado.",
+    "body": "No se pudo cargar {subject} en este momento. Inténtalo de nuevo o sigue explorando StreamGive con los enlaces de arriba.",
+    "defaultSubject": "esta página",
+    "reference": "Referencia del error:",
+    "retry": "Intentar de nuevo"
+  },
+  "Toast": {
+    "dismiss": "Cerrar notificación"
+  },
+  "ShareButton": {
+    "share": "Compartir"
   },
   "CopyLinkButton": {
     "copy": "Copiar enlace",
