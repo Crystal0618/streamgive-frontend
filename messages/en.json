@@ -196,7 +196,8 @@
     "withdrawn": "Withdrawn",
     "created": "Created",
     "lastUpdated": "Last updated",
-    "onChainId": "On-chain ID"
+    "onChainId": "On-chain ID",
+    "streamId": "Stream ID"
   },
   "Explorer": {
     "heading": "Explore NGOs",
@@ -378,6 +379,25 @@
     "dashboard": "Your donations",
     "ngoAdmin": "NGO admin",
     "platformAdmin": "Platform admin"
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "notPublished": "StreamGive hasn't published a privacy policy yet.",
+    "dataBeforeCode": "In the meantime, what we actually hold: the frontend keeps no server-side session. Wallet addresses, NGO applications and transaction records are handled by",
+    "dataAfterCode": ", and donation and withdrawal activity is itself public on the Stellar network, independent of this site.",
+    "questions": "Questions about data handling?",
+    "issueLink": "Open an issue on GitHub",
+    "newTabCue": "(opens in a new tab)"
+  },
+  "Terms": {
+    "title": "Terms of Service",
+    "notPublished": "StreamGive hasn't published formal terms of service yet.",
+    "openSourceBeforeLink": "StreamGive is open-source software (see the",
+    "githubOrg": "GitHub organization",
+    "openSourceAfterLink": ") that lets donors stream funds to verified NGOs on the Stellar network. Every donation, stream and withdrawal it facilitates is an on-chain transaction you sign yourself. The site is a client for the Stellar network, not a custodian of your funds.",
+    "questions": "Questions in the meantime?",
+    "issueLink": "Open an issue on GitHub",
+    "newTabCue": "(opens in a new tab)"
   },
   "Accessibility": {
     "title": "Accessibility Statement",

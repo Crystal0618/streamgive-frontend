@@ -190,7 +190,8 @@
     "withdrawn": "Retiré",
     "created": "Créé le",
     "lastUpdated": "Dernière mise à jour",
-    "onChainId": "Identifiant on-chain"
+    "onChainId": "Identifiant on-chain",
+    "streamId": "Identifiant du flux"
   },
   "Explorer": {
     "heading": "Découvrir les ONG",
@@ -365,6 +366,25 @@
     "dashboard": "Vos dons",
     "ngoAdmin": "Administration de l'ONG",
     "platformAdmin": "Administration de la plateforme"
+  },
+  "Privacy": {
+    "title": "Politique de confidentialité",
+    "notPublished": "StreamGive n'a pas encore publié de politique de confidentialité.",
+    "dataBeforeCode": "En attendant, voici ce que nous conservons réellement : le frontend ne garde aucune session côté serveur. Les adresses de portefeuille, les candidatures des ONG et les enregistrements de transactions sont gérés par",
+    "dataAfterCode": ", et l'activité de dons et de retraits est elle-même publique sur le réseau Stellar, indépendamment de ce site.",
+    "questions": "Des questions sur le traitement des données ?",
+    "issueLink": "Ouvrir un ticket sur GitHub",
+    "newTabCue": "(s'ouvre dans un nouvel onglet)"
+  },
+  "Terms": {
+    "title": "Conditions d'utilisation",
+    "notPublished": "StreamGive n'a pas encore publié de conditions d'utilisation formelles.",
+    "openSourceBeforeLink": "StreamGive est un logiciel open source (voir",
+    "githubOrg": "l'organisation GitHub",
+    "openSourceAfterLink": ") qui permet aux donateurs de diffuser des fonds vers des ONG vérifiées sur le réseau Stellar. Chaque don, flux et retrait qu'il facilite est une transaction on-chain que vous signez vous-même. Le site est un client du réseau Stellar, pas un dépositaire de vos fonds.",
+    "questions": "Des questions en attendant ?",
+    "issueLink": "Ouvrir un ticket sur GitHub",
+    "newTabCue": "(s'ouvre dans un nouvel onglet)"
   },
   "Accessibility": {
     "title": "Déclaration d'accessibilité",
