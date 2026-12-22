@@ -227,7 +227,8 @@
     "compareBack": "Back to explorer",
     "verification": "Verification",
     "notVerified": "Not verified",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "resultCount": "{count, plural, =0 {No NGOs found} one {# NGO found} other {# NGOs found}}"
   },
   "Apply": {
     "heading": "Apply as an NGO",
@@ -535,6 +536,20 @@
     "ariaLabel": "Copy address {address}",
     "announceCopied": "Address copied to clipboard.",
     "announceFailed": "Could not copy the address. Copy it manually instead."
+  },
+  "RouteError": {
+    "eyebrow": "Something went wrong",
+    "heading": "We hit an unexpected issue.",
+    "body": "{subject} couldn’t be loaded right now. Please try again, or keep exploring StreamGive using the links above.",
+    "defaultSubject": "This page",
+    "reference": "Error reference:",
+    "retry": "Try again"
+  },
+  "Toast": {
+    "dismiss": "Dismiss notification"
+  },
+  "ShareButton": {
+    "share": "Share"
   },
   "CopyLinkButton": {
     "copy": "Copy link",

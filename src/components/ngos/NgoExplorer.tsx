@@ -229,6 +229,10 @@ export function NgoExplorer({ ngos }: { ngos: NgoProfile[] }) {
         </p>
       )}
 
+      <p aria-live="polite" className="mt-6 text-sm text-gray-600 dark:text-gray-400">
+        {t('resultCount', { count: filteredNgos.length })}
+      </p>
+
       {filteredNgos.length === 0 ? (
         <p className="mt-8 text-gray-600 dark:text-gray-400">
           {t('noSearchResults', { query: searchQuery.trim() })}
