@@ -375,6 +375,16 @@
     "issueLink": "Ouvrir un ticket sur GitHub",
     "newTabCue": "(s'ouvre dans un nouvel onglet)"
   },
+  "Terms": {
+    "title": "Conditions d'utilisation",
+    "notPublished": "StreamGive n'a pas encore publié de conditions d'utilisation formelles.",
+    "openSourceBeforeLink": "StreamGive est un logiciel open source (voir",
+    "githubOrg": "l'organisation GitHub",
+    "openSourceAfterLink": ") qui permet aux donateurs de diffuser des fonds vers des ONG vérifiées sur le réseau Stellar. Chaque don, flux et retrait qu'il facilite est une transaction on-chain que vous signez vous-même. Le site est un client du réseau Stellar, pas un dépositaire de vos fonds.",
+    "questions": "Des questions en attendant ?",
+    "issueLink": "Ouvrir un ticket sur GitHub",
+    "newTabCue": "(s'ouvre dans un nouvel onglet)"
+  },
   "Accessibility": {
     "title": "Déclaration d'accessibilité",
     "intro": "StreamGive vise à respecter les Règles pour l'accessibilité des contenus Web (WCAG) 2.1 niveau AA. Le site prend en charge la navigation au clavier, les lecteurs d'écran, la réduction des animations et les thèmes clair, sombre et à contraste élevé.",
