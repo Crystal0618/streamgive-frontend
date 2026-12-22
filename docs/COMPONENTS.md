@@ -7,11 +7,15 @@ and isn't repeated here — this covers the reusable pieces those pages render.
 ```
 src/components/
 ├── common/
+│   ├── BackendStatusNotice.tsx  - App-wide notice shown when the backend readiness probe fails. Polls every 60s, pauses while the tab is hidden. Rendered by AppShell.
 │   ├── ConnectWalletPrompt.tsx  — "Please connect your wallet" card shown in place of a protected page/form's content.
 │   ├── CopyAddressButton.tsx    — Copies a full address to the clipboard, showing a brief label change as confirmation.
 │   ├── CopyLinkButton.tsx       — Copies the current page URL to the clipboard, with the same confirmation style.
 │   ├── EnvironmentBanner.tsx    — Persistent banner shown on every page whenever the app isn't pointed at mainnet.
-│   └── RouteProgressBar.tsx     — Top-of-page progress indicator shown during route transitions.
+│   ├── OfflineBanner.tsx        - Alert banner shown when the browser goes offline, so failed requests aren't mistaken for an outage. Rendered by AppShell.
+│   ├── OfflineView.tsx          - Full-page "you're offline" view with a retry button. Used by the /offline page.
+│   ├── RouteProgressBar.tsx     — Top-of-page progress indicator shown during route transitions.
+│   └── ServiceWorkerRegister.tsx - Renders nothing; registers /sw.js on mount and ignores failures. Mounted in src/app/layout.tsx.
 ├── dashboard/
 │   └── StreamControls.tsx       — Donor controls for an active stream: top up, modify the rate, or cancel it.
 ├── donate/
