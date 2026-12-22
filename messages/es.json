@@ -226,7 +226,8 @@
     "compareEmpty": "Selecciona al menos dos ONG para comparar.",
     "compareBack": "Volver al explorador",
     "verification": "Verificación",
-    "notVerified": "No verificada"
+    "notVerified": "No verificada",
+    "backToTop": "Volver arriba"
   },
   "Apply": {
     "heading": "Postular como ONG",

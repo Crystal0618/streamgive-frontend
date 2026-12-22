@@ -220,7 +220,8 @@
     "compareEmpty": "Sélectionnez au moins deux ONG à comparer.",
     "compareBack": "Retour à l'explorateur",
     "verification": "Vérification",
-    "notVerified": "Non vérifiée"
+    "notVerified": "Non vérifiée",
+    "backToTop": "Retour en haut"
   },
   "Apply": {
     "heading": "Déposer une demande en tant qu'ONG",

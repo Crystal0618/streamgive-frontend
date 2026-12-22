@@ -226,7 +226,8 @@
     "compareEmpty": "Select at least two NGOs to compare.",
     "compareBack": "Back to explorer",
     "verification": "Verification",
-    "notVerified": "Not verified"
+    "notVerified": "Not verified",
+    "backToTop": "Back to top"
   },
   "Apply": {
     "heading": "Apply as an NGO",
