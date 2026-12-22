@@ -226,7 +226,8 @@
     "compareEmpty": "Select at least two NGOs to compare.",
     "compareBack": "Back to explorer",
     "verification": "Verification",
-    "notVerified": "Not verified"
+    "notVerified": "Not verified",
+    "backToTop": "Back to top"
   },
   "Apply": {
     "heading": "Apply as an NGO",
@@ -372,6 +373,23 @@
     "viewProfile": "View {ngoName}'s profile",
     "seeAllStreams": "See all your streams"
   },
+  "RouteLoading": {
+    "dashboard": "Your donations",
+    "ngoAdmin": "NGO admin",
+    "platformAdmin": "Platform admin"
+  },
+  "Accessibility": {
+    "title": "Accessibility Statement",
+    "intro": "StreamGive aims to meet the Web Content Accessibility Guidelines (WCAG) 2.1 level AA. The site supports keyboard navigation, screen readers, reduced motion, and light, dark and high contrast themes.",
+    "limitationsHeading": "Known limitations",
+    "limitationWallet": "Wallet extensions and their signing prompts are outside our control and may not be fully accessible.",
+    "limitationTranslations": "Some translated pages may lag behind the English version.",
+    "limitationLive": "Live-updating figures, such as the impact page, refresh automatically.",
+    "reportHeading": "Report a barrier",
+    "reportBody": "If you run into an accessibility barrier, please tell us what page you were on and what assistive technology you use.",
+    "reportLink": "Open an issue on GitHub",
+    "newTabCue": "(opens in a new tab)"
+  },
   "Metadata": {
     "title": "StreamGive — Transparent Donations for NGOs",
     "description": "Support trusted NGOs and make a meaningful impact through transparent donations.",
@@ -467,6 +485,8 @@
   "Faq": {
     "title": "Frequently asked questions",
     "description": "Answers about streams, fees, cancelling, refunds and wallets.",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
     "items": [
       {
         "question": "What is a stream?",

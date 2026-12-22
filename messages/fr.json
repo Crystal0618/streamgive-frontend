@@ -220,7 +220,8 @@
     "compareEmpty": "Sélectionnez au moins deux ONG à comparer.",
     "compareBack": "Retour à l'explorateur",
     "verification": "Vérification",
-    "notVerified": "Non vérifiée"
+    "notVerified": "Non vérifiée",
+    "backToTop": "Retour en haut"
   },
   "Apply": {
     "heading": "Déposer une demande en tant qu'ONG",
@@ -359,6 +360,23 @@
     "viewProfile": "Voir le profil de {ngoName}",
     "seeAllStreams": "Voir tous vos flux"
   },
+  "RouteLoading": {
+    "dashboard": "Vos dons",
+    "ngoAdmin": "Administration de l'ONG",
+    "platformAdmin": "Administration de la plateforme"
+  },
+  "Accessibility": {
+    "title": "Déclaration d'accessibilité",
+    "intro": "StreamGive vise à respecter les Règles pour l'accessibilité des contenus Web (WCAG) 2.1 niveau AA. Le site prend en charge la navigation au clavier, les lecteurs d'écran, la réduction des animations et les thèmes clair, sombre et à contraste élevé.",
+    "limitationsHeading": "Limites connues",
+    "limitationWallet": "Les extensions de portefeuille et leurs fenêtres de signature échappent à notre contrôle et peuvent ne pas être entièrement accessibles.",
+    "limitationTranslations": "Certaines pages traduites peuvent être en retard sur la version anglaise.",
+    "limitationLive": "Les chiffres mis à jour en direct, comme la page d'impact, s'actualisent automatiquement.",
+    "reportHeading": "Signaler un obstacle",
+    "reportBody": "Si vous rencontrez un obstacle d'accessibilité, indiquez-nous la page concernée et la technologie d'assistance que vous utilisez.",
+    "reportLink": "Ouvrir un ticket sur GitHub",
+    "newTabCue": "(s'ouvre dans un nouvel onglet)"
+  },
   "Metadata": {
     "title": "StreamGive — Des dons transparents pour les ONG",
     "description": "Soutenez des ONG de confiance et contribuez à un impact positif grâce à des dons transparents.",
@@ -404,6 +422,8 @@
   "Faq": {
     "title": "Questions fréquentes",
     "description": "Réponses sur les flux, les frais, l'annulation, les remboursements et les portefeuilles.",
+    "expandAll": "Tout développer",
+    "collapseAll": "Tout réduire",
     "items": [
       {
         "question": "Qu'est-ce qu'un flux ?",
