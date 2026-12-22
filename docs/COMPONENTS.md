@@ -6,6 +6,8 @@ and isn't repeated here — this covers the reusable pieces those pages render.
 
 ```
 src/components/
+├── apply/
+│   └── ApplicationStatusPanel.tsx - Shows an NGO application's status (pending, approved, rejected), with the reviewer note on rejection. Used on the apply page.
 ├── common/
 │   ├── AppShell.tsx             - Wraps every route in the persistent chrome (banners, progress bar) and the wallet and toast providers; skips the chrome on /embed/*. Used by src/app/layout.tsx.
 │   ├── BackendStatusNotice.tsx  - App-wide notice shown when the backend readiness probe fails. Polls every 60s, pauses while the tab is hidden. Rendered by AppShell.
@@ -19,12 +21,18 @@ src/components/
 │   ├── ServiceWorkerRegister.tsx - Renders nothing; registers /sw.js on mount and ignores failures. Mounted in src/app/layout.tsx.
 │   └── ShareButton.tsx          - Opens the native share sheet when available, otherwise copies the page link. Used on the NGO profile page.
 ├── dashboard/
+│   ├── EndingSoonBadge.tsx      - Amber badge for a stream that is close to running out of funds. Used on the dashboard page.
 │   └── StreamControls.tsx       — Donor controls for an active stream: top up, modify the rate, or cancel it.
 ├── donate/
 │   └── CreateStreamForm.tsx     — Form to start a new donation stream to an NGO (amount, token, duration).
+├── embed/
+│   └── EmbedAutoResizer.tsx     - Posts the widget's height to the parent window as streamgive:resize so a host page can resize its iframe. Used on the embed page.
+├── faq/
+│   └── FaqAccordion.tsx         - Accessible expand/collapse list of questions with an expand-all toggle. Used on the FAQ page.
 ├── landing/
 │   ├── HowItWorks.tsx           — Static three-step "how it works" section on the landing page.
-│   └── StatsStrip.tsx           — Server-rendered platform stats strip (total committed, active streams, verified NGOs).
+│   ├── StatsStrip.tsx           — Server-rendered platform stats strip (total committed, active streams, verified NGOs).
+│   └── StatsStripSkeleton.tsx   - Loading placeholder with the same shape as StatsStrip. Used as its Suspense fallback on the landing page.
 ├── layout/
 │   ├── Footer.tsx               — Site-wide footer with links to GitHub and the docs repo.
 │   ├── Header.tsx                — Site-wide nav bar: logo, page links, wallet connect button, mobile menu.
