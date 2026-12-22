@@ -372,6 +372,11 @@
     "viewProfile": "View {ngoName}'s profile",
     "seeAllStreams": "See all your streams"
   },
+  "RouteLoading": {
+    "dashboard": "Your donations",
+    "ngoAdmin": "NGO admin",
+    "platformAdmin": "Platform admin"
+  },
   "Metadata": {
     "title": "StreamGive — Transparent Donations for NGOs",
     "description": "Support trusted NGOs and make a meaningful impact through transparent donations.",

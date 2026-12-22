@@ -372,6 +372,11 @@
     "viewProfile": "Ver el perfil de {ngoName}",
     "seeAllStreams": "Ver todos tus flujos"
   },
+  "RouteLoading": {
+    "dashboard": "Tus donaciones",
+    "ngoAdmin": "Administración de la ONG",
+    "platformAdmin": "Administración de la plataforma"
+  },
   "Metadata": {
     "title": "StreamGive — Donaciones transparentes para ONG",
     "description": "Apoya a organizaciones confiables y genera un impacto significativo mediante donaciones transparentes.",
