@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 
+import { RetryBlock } from '@/components/common/RetryBlock';
 import { formatAmount } from '@/lib/format';
 import { loadPlatformImpact, type PlatformImpact } from '@/lib/impact';
 import { useSharedClock } from '@/lib/useSharedClock';
@@ -119,18 +120,13 @@ export default function ImpactPage() {
         </p>
 
         {loadError && !impact && (
-          <div className="mt-8">
-            <p className="text-red-600 dark:text-red-400">
-              Couldn&apos;t load platform stats. Please check your connection and try again.
-            </p>
-            <button
-              type="button"
-              onClick={() => { setLoadError(false); setRetryCount((c) => c + 1); }}
-              className="mt-3 rounded-md border border-gray-300 px-4 py-2 text-sm font-medium hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800"
-            >
-              Retry
-            </button>
-          </div>
+          <RetryBlock
+            message="Couldn't load platform stats. Please check your connection and try again."
+            onRetry={() => {
+              setLoadError(false);
+              setRetryCount((c) => c + 1);
+            }}
+          />
         )}
 
         {/* Keep the last good numbers on screen when a later poll fails;
